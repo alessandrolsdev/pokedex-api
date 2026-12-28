@@ -1,6 +1,8 @@
-# Pokédex Dinâmico com Webpack  Pokédex Dinâmico com Webpack
+# Pokédex
 
-![Pokédex Screenshot](site.png) Uma aplicação web moderna e responsiva que permite aos usuários explorar informações detalhadas sobre Pokémon, utilizando a [PokéAPI v2](https://pokeapi.co/) como fonte de dados. Este projeto foi construído com HTML, CSS e JavaScript puros (ES6+), mas utiliza um robusto processo de build gerenciado pelo Webpack 5 para otimização, modularização e um fluxo de desenvolvimento eficiente.
+![Pokédex Screenshot](site.png)
+
+Uma aplicação web moderna e responsiva que permite aos usuários explorar informações detalhadas sobre Pokémon, utilizando a [PokéAPI v2](https://pokeapi.co/) como fonte de dados. Este projeto foi construído com HTML, CSS e JavaScript puros (ES6+), mas utiliza um robusto processo de build gerenciado pelo Webpack 5 para otimização, modularização e um fluxo de desenvolvimento eficiente.
 
 ## ✨ Funcionalidades Principais
 
@@ -49,8 +51,8 @@ Você precisará ter o [Node.js](https://nodejs.org/) (que inclui o npm) instala
 
 1.  **Clone o repositório:**
     ```bash
-    git clone [https://github.com/alessandrolsdev/Pokedex.git]
-    cd seu-repositorio-pokedex
+    git clone https://github.com/alessandrolsdev/pokedex-api.git
+    cd pokedex-api
     ```
 
 2.  **Instale as dependências:**
@@ -72,8 +74,7 @@ Você precisará ter o [Node.js](https://nodejs.org/) (que inclui o npm) instala
 
 ## 🌐 Deploy (Link Online)
 
-*Você pode acessar a versão online deste projeto aqui:*
-[**https://pokedex-lsdev.netlify.app**] 
+**[pokedex-lsdev.netlify.app](https://pokedex-lsdev.netlify.app)**
 
 ## 🔮 Próximos Passos (Possíveis Melhorias)
 
